@@ -1,0 +1,3 @@
+Clay is the story of civilization, emerging from a riverside clay-bed after a botched ritual turned the surrounding area into an enchanted primordial soup. The new species, a race of tiny, blobby, clay people, find their creator gone, and the Great Body of the golem he failed to create the only thing left behind.
+
+A 2-D city builder, Clay focuses on the mental, cultural, and philosophical development of a species never meant to be sentient.
