@@ -219,7 +219,15 @@ interested in teaching its methods to other golems.
 
 
 
+Feldspar
+- A compound created when patches of oversaturated clay are exposed to heat. Used for advanced ceramics and as a flux.
 
+
+Unlike artificially saturated clay, naturally saturated clay does not release its mana when over-heated. Instead, its branches melt into a liquid state, and after rapid cooling, crystallize into small pockets of highly concentrated mana. New branches eventually grow, and if the process of melting them is repeated enough, feldspar is formed. 
+
+jagged crystals
+
+Naturally saturated clay is an anomaly of golem society.
 
 
 
